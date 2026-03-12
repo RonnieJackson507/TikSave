@@ -1,0 +1,18 @@
+{
+  "name": "tiktok-image-downloader",
+  "version": "1.0.0",
+  "description": "Download HD no-watermark images from TikTok slideshows",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "axios": "^1.7.9",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
