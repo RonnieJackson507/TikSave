@@ -75,7 +75,3 @@ Paste a TikTok photo/slideshow URL, preview all the images, and download them in
 - Rate limiting or bot detection by TikTok may occasionally cause fetch failures
 
 ---
-
-## License
-
-MIT — see [LICENSE](LICENSE) for details.
